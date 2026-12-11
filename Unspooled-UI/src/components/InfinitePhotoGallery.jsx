@@ -1,9 +1,120 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import "@fontsource/shrikhand"; // retro display font for the title
 import "./InfinitePhotoGallery.css";
 import { fetchNaturePhotos } from "./picsum";
 
 const PAGE_SIZE = 20;
 const BACK_TO_TOP_THRESHOLD = 480;
+
+// Start downloading a big image before it's needed (on hover, or for the
+// next/previous photo in the lightbox), so it's already cached when shown.
+const preloaded = new Set();   // downloads we've started
+const loadedUrls = new Set();  // downloads that have finished
+function preloadImage(url) {
+    if (!url || preloaded.has(url)) return;
+    preloaded.add(url);
+    const img = new Image();
+    img.onload = () => loadedUrls.add(url);
+    img.src = url;
+}
+
+// Retro cassette logo (inline SVG, no image file needed).
+// Olive shell, cream label with 70s stripes, brown tape wound on the reels.
+// The hubs have the class "cassette__reel" so CSS can spin them.
+function CassetteIcon() {
+    const OLIVE = "#484812";
+    const DARK = "#26260a";
+    const CREAM = "#f1f1de";
+
+    // a reel hub with 6 teeth
+    const hub = (cx, cy) => (
+        <g className="cassette__reel">
+            <circle cx={cx} cy={cy} r="2.9" fill={CREAM} />
+            {[0, 60, 120, 180, 240, 300].map((deg) => (
+                <rect
+                    key={deg}
+                    x={cx - 0.45}
+                    y={cy - 2.9}
+                    width="0.9"
+                    height="1.2"
+                    fill={DARK}
+                    transform={`rotate(${deg} ${cx} ${cy})`}
+                />
+            ))}
+            <circle cx={cx} cy={cy} r="0.9" fill={DARK} />
+        </g>
+    );
+
+    return (
+        <svg className="cassette" viewBox="0 0 64 42" aria-hidden="true">
+            {/* shell */}
+            <rect x="1" y="1" width="62" height="40" rx="5" fill={OLIVE} stroke={DARK} strokeWidth="1.5" />
+            {/* corner screws */}
+            {[[5, 5], [59, 5], [5, 37], [59, 37]].map(([x, y]) => (
+                <g key={`${x}-${y}`}>
+                    <circle cx={x} cy={y} r="1.4" fill="#d9d9bf" />
+                    <line x1={x - 0.8} y1={y} x2={x + 0.8} y2={y} stroke={DARK} strokeWidth="0.5" />
+                </g>
+            ))}
+            {/* label */}
+            <rect x="7" y="4.5" width="50" height="23" rx="2.5" fill={CREAM} />
+            {/* handwritten title squiggle + "A" side marker */}
+            <path
+                d="M15 8.2 q1.5 -1.8 3 0 t3 0 t3 0 t3 0 t3 0 t3 0"
+                fill="none"
+                stroke={OLIVE}
+                strokeWidth="0.9"
+                strokeLinecap="round"
+            />
+            <circle cx="11" cy="8" r="2" fill="#d9682b" />
+            <path d="M10.2 9 L11 6.9 L11.8 9 M10.5 8.3 H11.5" fill="none" stroke={CREAM} strokeWidth="0.55" />
+            {/* tape window */}
+            <rect x="15" y="10.5" width="34" height="11" rx="5.5" fill={DARK} />
+            {/* wound tape: more on the left reel */}
+            <circle cx="23" cy="16" r="4.9" fill="#7a4a22" />
+            <circle cx="41" cy="16" r="3.7" fill="#7a4a22" />
+            {hub(23, 16)}
+            {hub(41, 16)}
+            {/* 70s stripes */}
+            <rect x="7" y="22.6" width="50" height="1.6" fill="#e8a33d" />
+            <rect x="7" y="24.6" width="50" height="1.6" fill="#d9682b" />
+            {/* bottom guide with holes */}
+            <path d="M17 41 L20.5 31 H43.5 L47 41 Z" fill="#3a3a0e" stroke={DARK} strokeWidth="1" />
+            <circle cx="26" cy="36" r="1.5" fill="#d9d9bf" />
+            <circle cx="38" cy="36" r="1.5" fill="#d9d9bf" />
+            <rect x="30.8" y="34.2" width="2.4" height="2.4" rx="0.4" fill="#d9d9bf" />
+        </svg>
+    );
+}
+
+// Lightbox image inside a fixed-size "stage", so the frame never jumps
+// between photos.
+// - Already downloaded (preloaded)? Show it immediately, no placeholder.
+// - Not yet? Show the blurred thumbnail, then fade the full image in on top.
+function LightboxImage({ photo }) {
+    const [loaded, setLoaded] = useState(() => loadedUrls.has(photo.fullUrl));
+    return (
+        <div className="lightbox__stage">
+            {!loaded && (
+                <img
+                    src={photo.thumbnailUrl}
+                    alt=""
+                    aria-hidden="true"
+                    className="lightbox__image lightbox__image--placeholder"
+                />
+            )}
+            <img
+                src={photo.fullUrl}
+                alt={photo.name}
+                className={`lightbox__image lightbox__image--full ${loaded ? "is-loaded" : ""}`}
+                onLoad={() => {
+                    loadedUrls.add(photo.fullUrl);
+                    setLoaded(true);
+                }}
+            />
+        </div>
+    );
+}
 
 export default function InfinitePhotoGallery() {
     const [photos, setPhotos] = useState([]);
@@ -112,15 +223,28 @@ export default function InfinitePhotoGallery() {
         return () => { document.body.style.overflow = ""; };
     }, [isLightboxOpen]);
 
+    // While the lightbox is open, preload the previous and next photos
+    // so the arrow keys feel instant.
+    useEffect(() => {
+        if (activeIndex === null || photos.length === 0) return;
+        const n = photos.length;
+        preloadImage(photos[(activeIndex + 1) % n]?.fullUrl);
+        preloadImage(photos[(activeIndex - 1 + n) % n]?.fullUrl);
+    }, [activeIndex, photos]);
+
     const activePhoto = isLightboxOpen ? photos[activeIndex] : null;
     const isInitialLoad = isLoading && photos.length === 0;
 
     return (
         <div className="gallery">
             <header className="gallery__header">
-                <p className="gallery__kicker">A reel that never runs out</p>
-                <div className="gallery__title-row">
-                    <h1 className="gallery__title">Unspooled</h1>
+                <div className="gallery__header-inner">
+                    {/* reels spin while photos are loading */}
+                    <h1 className={`gallery__title ${isLoading ? "is-loading" : ""}`}>
+                        <CassetteIcon />
+                        Unspooled
+                    </h1>
+                    <p className="gallery__kicker">A reel that never runs out</p>
                 </div>
             </header>
 
@@ -143,21 +267,31 @@ export default function InfinitePhotoGallery() {
                                 >
                                     <button
                                         type="button"
-                                        className="gallery__frame-button"
+                                        className="card"
                                         onClick={() => openLightbox(index)}
-                                        aria-label={`View photo by ${photo.name}`}
+                                        onMouseEnter={() => preloadImage(photo.fullUrl)}
+                                        onFocus={() => preloadImage(photo.fullUrl)}
+                                        aria-label={`View ${photo.name}`}
                                     >
-                                        <figure className="gallery__frame-inner">
+                                        {/* 1 + 2: title and caption, top-left */}
+                                        <div className="card__text">
+                                            <h2 className="card__title">{photo.name}</h2>
+                                            {/* This line will show the AI caption in the next phase */}
+                                            <p className="card__caption">AI caption coming soon.</p>
+                                        </div>
+
+                                        {/* 3: the photo, fully visible, in the middle */}
+                                        <div className="card__media">
                                             <img
                                                 src={photo.thumbnailUrl}
                                                 alt={photo.name}
                                                 loading="lazy"
-                                                className="gallery__image"
+                                                className="card__image"
                                             />
-                                            <figcaption className="gallery__caption">
-                                                <span className="gallery__caption-name">{photo.name}</span>
-                                            </figcaption>
-                                        </figure>
+                                        </div>
+
+                                        {/* 4: arrow, bottom-right */}
+                                        <span className="card__arrow" aria-hidden="true">→</span>
                                     </button>
                                 </li>
                             );
@@ -202,7 +336,8 @@ export default function InfinitePhotoGallery() {
                         aria-label="Previous"
                     >‹</button>
                     <figure className="lightbox__figure" onClick={(e) => e.stopPropagation()}>
-                        <img src={activePhoto.fullUrl} alt={activePhoto.name} className="lightbox__image" />
+                        {/* key makes React reset the loading state for each new photo */}
+                        <LightboxImage key={activePhoto.id} photo={activePhoto} />
                         <figcaption className="lightbox__caption">
                             <span className="lightbox__caption-name">{activePhoto.name}</span>
                             <span className="lightbox__caption-id">
