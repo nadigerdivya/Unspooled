@@ -1,0 +1,357 @@
+/* Design tokens ------------------------------------------------------- */
+.gallery {
+    --ink: #14171b;
+    --paper: #f7f6f2;
+    --frame: #ffffff;
+    --line: #d8d5cc;
+    --safelight: #b23b2e;
+    --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+    --sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+    background: var(--paper);
+    color: var(--ink);
+    min-height: 100%;
+    padding: 2.5rem 1.5rem 4rem;
+    font-family: var(--sans);
+}
+
+/* Header / signature sprocket strip ------------------------------------ */
+.gallery__header {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 2.5rem;
+    text-align: center;
+}
+
+.gallery__kicker {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--safelight);
+    margin: 0 0 0.6rem;
+}
+
+.gallery__title-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery__title {
+    font-size: clamp(2.4rem, 5vw, 3.75rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin: 0;
+    line-height: 1;
+}
+
+/* Grid ------------------------------------------------------------------ */
+.gallery__grid {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    max-width: 1200px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 900px) {
+    .gallery__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .gallery__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.gallery__item {
+    min-width: 0;
+}
+
+
+.gallery__image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background: var(--line);
+}
+
+.gallery__caption {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 30px 14px 14px;
+    background: linear-gradient(to top,
+            rgba(20, 23, 27, 0.85) 0%,
+            rgba(20, 23, 27, 0.4) 55%,
+            rgba(20, 23, 27, 0) 100%);
+    color: var(--paper);
+    pointer-events: none;
+}
+
+.gallery__caption-name {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Status / loading / error / end states --------------------------------- */
+.gallery__status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 2.5rem 0;
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    color: #6b6a63;
+}
+
+.gallery__spinner {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 2px solid var(--line);
+    border-top-color: var(--safelight);
+    animation: gallery-spin 0.8s linear infinite;
+}
+
+@keyframes gallery-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Footer strip ---------------------------------------------------------------- */
+.gallery__footer-strip {
+    margin-top: 3rem;
+}
+
+.gallery__filmstrip {
+    display: flex;
+    gap: 12px;
+    padding: 10px 24px;
+    background: var(--ink);
+    overflow: hidden;
+}
+
+.gallery__hole {
+    width: 9px;
+    height: 9px;
+    border-radius: 2px;
+    background: var(--paper);
+    opacity: 0.9;
+    flex: 0 0 auto;
+}
+
+.gallery__eyebrow--footer {
+    text-align: center;
+    padding: 1rem 0 0;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--safelight);
+    margin: 0;
+}
+
+.gallery__error {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 2rem 0;
+    text-align: center;
+    color: var(--ink);
+}
+
+.gallery__retry {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--paper);
+    border: none;
+    padding: 0.6rem 1.1rem;
+    cursor: pointer;
+}
+
+.gallery__retry:hover {
+    background: var(--safelight);
+}
+
+.gallery__retry:focus-visible,
+.gallery__back-to-top:focus-visible {
+    outline: 2px solid var(--safelight);
+    outline-offset: 2px;
+}
+
+.gallery__end {
+    text-align: center;
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    color: #6b6a63;
+    padding: 2rem 0;
+}
+
+/* Back to top ------------------------------------------------------------ */
+.gallery__back-to-top {
+    position: fixed;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--paper);
+    border: none;
+    border-radius: 999px;
+    padding: 0.7rem 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(20, 23, 27, 0.25);
+}
+
+.gallery__back-to-top:hover {
+    background: var(--safelight);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gallery__frame,
+    .gallery__spinner {
+        transition: none;
+        animation: none;
+    }
+}
+
+/* Frame as button reset --------------------------------------------------- */
+.gallery__frame-button {
+    all: unset;
+    display: block;
+    width: 100%;
+    cursor: pointer;
+}
+
+.gallery__frame-button:focus-visible .gallery__frame-inner {
+    outline: 2px solid var(--safelight);
+    outline-offset: 2px;
+}
+
+.gallery__frame-inner {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    background: var(--line);
+    border-radius: 3px;
+    box-shadow: 0 1px 2px rgba(20, 23, 27, 0.08);
+}
+
+/* Lightbox ------------------------------------------------------------------ */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 11, 13, 0.92);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 2rem;
+}
+
+.lightbox__figure {
+    position: relative;
+    max-width: min(90vw, 900px);
+    max-height: 85vh;
+    margin: 0;
+}
+
+.lightbox__image {
+    display: block;
+    max-width: 100%;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox__caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding-top: 0.9rem;
+    color: var(--paper);
+}
+
+.lightbox__caption-name {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.lightbox__caption-id {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: rgba(247, 246, 242, 0.65);
+}
+
+.lightbox__close {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.5rem;
+    background: transparent;
+    border: none;
+    color: var(--paper);
+    font-size: 1.4rem;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0.5rem;
+}
+
+.lightbox__close:hover {
+    color: var(--safelight);
+}
+
+.lightbox__nav {
+    background: transparent;
+    border: none;
+    color: var(--paper);
+    font-size: 2.5rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    flex: 0 0 auto;
+}
+
+.lightbox__nav:hover {
+    color: var(--safelight);
+}
+
+.lightbox__close:focus-visible,
+.lightbox__nav:focus-visible {
+    outline: 2px solid var(--safelight);
+    outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+    .lightbox {
+        padding: 1rem;
+    }
+
+    .lightbox__nav {
+        font-size: 2rem;
+        padding: 0.5rem;
+    }
+}
