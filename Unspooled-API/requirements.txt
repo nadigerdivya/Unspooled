@@ -1,0 +1,6 @@
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+transformers>=4.44,<5
+torch>=2.3
+pillow>=10
+requests>=2.31
