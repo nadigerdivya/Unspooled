@@ -2,6 +2,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import "@fontsource/shrikhand"; // retro display font for the title
 import "./InfinitePhotoGallery.css";
 import { fetchNaturePhotos } from "./picsum";
+import PhotoCard from "./PhotoCard";
+import { getCachedCaption } from "./hooks/useCaption";
 
 const PAGE_SIZE = 20;
 const BACK_TO_TOP_THRESHOLD = 480;
@@ -124,6 +126,7 @@ export default function InfinitePhotoGallery() {
     const [hasMore, setHasMore] = useState(true);
     const [showBackToTop, setShowBackToTop] = useState(false);
     const [activeIndex, setActiveIndex] = useState(null);
+    const [copied, setCopied] = useState(false);
 
     const isFetchingRef = useRef(false);
     const lastItemRef = useRef(null);
@@ -265,34 +268,11 @@ export default function InfinitePhotoGallery() {
                                     ref={isLast ? lastItemRef : null}
                                     data-testid="photo-item"
                                 >
-                                    <button
-                                        type="button"
-                                        className="card"
-                                        onClick={() => openLightbox(index)}
-                                        onMouseEnter={() => preloadImage(photo.fullUrl)}
-                                        onFocus={() => preloadImage(photo.fullUrl)}
-                                        aria-label={`View ${photo.name}`}
-                                    >
-                                        {/* 1 + 2: title and caption, top-left */}
-                                        <div className="card__text">
-                                            <h2 className="card__title">{photo.name}</h2>
-                                            {/* This line will show the AI caption in the next phase */}
-                                            <p className="card__caption">AI caption coming soon.</p>
-                                        </div>
-
-                                        {/* 3: the photo, fully visible, in the middle */}
-                                        <div className="card__media">
-                                            <img
-                                                src={photo.thumbnailUrl}
-                                                alt={photo.name}
-                                                loading="lazy"
-                                                className="card__image"
-                                            />
-                                        </div>
-
-                                        {/* 4: arrow, bottom-right */}
-                                        <span className="card__arrow" aria-hidden="true">→</span>
-                                    </button>
+                                    <PhotoCard
+                                        photo={photo}
+                                        onOpen={() => openLightbox(index)}
+                                        onHover={() => preloadImage(photo.fullUrl)}
+                                    />
                                 </li>
                             );
                         })}
@@ -339,9 +319,32 @@ export default function InfinitePhotoGallery() {
                         {/* key makes React reset the loading state for each new photo */}
                         <LightboxImage key={activePhoto.id} photo={activePhoto} />
                         <figcaption className="lightbox__caption">
-                            <span className="lightbox__caption-name">{activePhoto.name}</span>
+                            <span className="lightbox__caption-text">
+                                <span className="lightbox__caption-name">{activePhoto.name}</span>
+                                {getCachedCaption(activePhoto.thumbnailUrl) && (
+                                    <span className="lightbox__caption-ai">
+                                        {getCachedCaption(activePhoto.thumbnailUrl)}
+                                    </span>
+                                )}
+                            </span>
                             <span className="lightbox__caption-id">
-                                {activeIndex + 1} of {photos.length}
+                                {/* Dev-only helper for collecting gold examples:
+                                    copies "id <tab> stock caption" for a spreadsheet */}
+                                {import.meta.env.DEV && (
+                                    <button
+                                        type="button"
+                                        className="lightbox__copy"
+                                        onClick={async () => {
+                                            const caption = getCachedCaption(activePhoto.thumbnailUrl) ?? "";
+                                            await navigator.clipboard.writeText(`${activePhoto.id}\t${caption}`);
+                                            setCopied(true);
+                                            setTimeout(() => setCopied(false), 1500);
+                                        }}
+                                    >
+                                        {copied ? "Copied!" : `Copy #${activePhoto.id} + caption`}
+                                    </button>
+                                )}
+                                <span>{activeIndex + 1} of {photos.length}</span>
                             </span>
                         </figcaption>
                     </figure>
