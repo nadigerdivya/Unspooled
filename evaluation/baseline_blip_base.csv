@@ -1,0 +1,37 @@
+﻿Sl no,Picsum_id,Blip_caption,Labels,Notes,Set
+1,#0,a laptop and pen on top of a wooden table,Correct,a book is also visible,Baseline
+2,#1,a man sitting at a table using a laptop,Correct,,Baseline
+3,#2,a laptop and a cup of coffee on a wooden table,Correct,,Baseline
+4,#3,a man using his smartphone on a laptop,Relation,"its actually, a man using a smartphone infant of his laptop",Baseline
+5,#4,a person writing on a notebook with a laptop in the background,Correct,,Baseline
+6,#5,a man sitting at a table using a laptop,Correct,,Baseline
+7,#6,a laptop and a glass of water on a wooden table,Correct,a notebook with pen is missing,Baseline
+8,#7,a person sitting at a table with a laptop and notebook,Hallucination,"its actually a person sitting at a table and writing on notebook, there is no laptop.",Baseline
+9,#8,"a laptop, phone and cup of coffee on a wooden table",Correct,,Baseline
+10,#9,a laptop and a credit card sitting on top of a wooden table,Misidentification,"there is no credit card, it’s a notebook",Baseline
+11,#10,a view of the ocean from a hill top,Correct,,Baseline
+12,#11,a river in the middle of a grassy field,Correct,,Baseline
+13,#12,a beach with rocks and water in the background,Correct,,Baseline
+14,#13,a beach with rocks and trees on the shore,Correct,,Baseline
+15,#14,rocks on the shore of a body of water,Correct,,Baseline
+16,#15,a small waterfall in the middle of a forest,Attribute,its not a small waterfall,Baseline
+17,#16,a view of the ocean from a rocky shore,Correct,,Baseline
+18,#17,the path to the beach,Correct,,Baseline
+19,#18,tall grass in a field,Correct,,Baseline
+20,#19,moss growing on the side of a tree,Correct,,Baseline
+21,#20,"a desk with a laptop, phone and notebook",Correct,,Baseline
+22,#21,a pair of white shoes sitting on top of a table,Correct,,Baseline
+23,#22,a man in a suit walking across a street,Correct,,Baseline
+24,#23,a fork and knife on a table,Hallucination,its only forks. No knife,Baseline
+25,#24,an open book sitting on top of a wooden table,Correct,,Baseline
+26,#25,the sun is shining through the branches of a tree,Correct,,Baseline
+27,#26,an assortment of men's accessories laid out on a table,Correct,,Baseline
+28,#27,a man sitting on the edge of a cliff looking out at the ocean,Hallucination,there is no man. Its just a cliff and the ocean,Baseline
+29,#28,a river flowing through a lush green forest,Correct,,Baseline
+30,#29,snow covered mountains in the himalayas,Hallucination,Not sure if it is Himalayas,Baseline
+31,#30,a coffee mug sitting on top of a table,Correct,,Baseline
+32,#42,a cup of coffee on a wooden table,Count,There are two cups,Error example
+33,#63,a cup of coffee on a red background,Correct,,Error example
+34,#64,a woman with sunglasses and flowers in her hair,Relation,"flowers in her hand, not in her hair",Error example
+35,#169,two pigs eating grass in a field,Misidentification,there is no pigs its dogs,Error example
+35,#185,a lone tree in the middle of the desert,Hallucination,there is no tree. Its just a middle of the dessert,Error example
