@@ -1,0 +1,893 @@
+{"photo_id": 1, "caption": "Fingers poised above keys, the screen waits for stories.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 2, "caption": "A hushed morning, a clean workspace, and a grounded start each day.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 3, "caption": "A quiet moment between screen and hand, waiting to connect.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 37}
+{"photo_id": 4, "caption": "A pen moves gently across the page, thoughts taking shape.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 5, "caption": "Fingers poised over keys, ready to bring thoughts to life.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 6, "caption": "A waiting screen on a laptop, soft light spilling in.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 7, "caption": "Notes take shape beside quiet sips and scattered tools.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 8, "caption": "An empty screen waits, ready for the next story to unfold.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 9, "caption": "An open laptop waits for stories yet to be told.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 11, "caption": "A winding stream carves through fields beneath misted hills.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 12, "caption": "Rugged stones hold the shore while the tide stretches beyond.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 13, "caption": "A lone driftwood waits where the stones meet the sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 14, "caption": "Rough stones meet the endless calm of the sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 15, "caption": "A waterfall's steady fall echoes through the mossy rocks.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 16, "caption": "Driftwood rests among the rocks as mist hugs distant hills.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 17, "caption": "A clean trail of warm sand leading straight to the tide.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 18, "caption": "Where the wind writes quiet lines across the grass.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 19, "caption": "Moss clings to the towering tree, reaching toward the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 21, "caption": "White heels rest against a wall splattered with memories.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 22, "caption": "A solitary figure treads the cracked gray pavement.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 23, "caption": "Forks that reach out, caught between light and shadow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 24, "caption": "The worn pages of a story waiting to be told again.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 25, "caption": "Branches stretch upward, catching light like scattered stars.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 26, "caption": "A quiet order of daily essentials laid with care.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 31}
+{"photo_id": 27, "caption": "A rocky shore meets the tide as distant figures float in calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 28, "caption": "Water flows over worn stone through the embrace of dense green.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 29, "caption": "A towering peak veiled gently by drifting clouds above.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 31, "caption": "Two feet rest, silhouetted against soft, glowing light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 32, "caption": "A weathered bench waits beneath the anchor of hope.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 33, "caption": "Tiny flowers reach through the soft morning haze and light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 34, "caption": "Rust and sunlight blend on the weathered red barrel standing still.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 35, "caption": "Protected by needles, thriving in the dry.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 36, "caption": "Fragments of a device laid bare, revealing hidden complexity.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 37, "caption": "The ocean stretches wide beyond the rocky cliff and blooming hedge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 38, "caption": "A single streak cuts the vast, drifting sky above.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 39, "caption": "The needle hovers, ready to trace stories in grooves.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 41, "caption": "Drops of rain gather like scattered thoughts on smooth wood.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 42, "caption": "Two cups of coffee waiting on a sunlit wooden table.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 43, "caption": "Lights shimmer along the bridge, holding the city's pulse at night.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 44, "caption": "The shoreline fades into mist, where sea and sky dissolve.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 45, "caption": "Sunlight filters through the weathered windshield of a tuk-tuk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 46, "caption": "Undulating hills stretch beneath an endless pale blue sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 47, "caption": "A weathered pier stretches into the calm, shadowed sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 48, "caption": "A quiet workspace where ideas begin to take shape.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 30}
+{"photo_id": 49, "caption": "Whitewashed homes climb the hillside under the fluttering Greek flag.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 26}
+{"photo_id": 51, "caption": "A restless ocean under heavy skies, waiting for change.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 52, "caption": "Sunlight traces the weathered wood of the empty pier.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 53, "caption": "A single cloud drifts like smoke against a clear sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 54, "caption": "A group gathered atop jagged rocks beneath a vast sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 55, "caption": "A small branch reaches toward light from cracked stone.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 56, "caption": "Colors blur into soft circles, echoing distant city lights.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 57, "caption": "Cobblestone street framed by fire escapes under a clear sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 58, "caption": "The lone lighthouse stands firm beneath a restless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 59, "caption": "Weathered posts hold the fragile line where wild grass clings.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 61, "caption": "Ancient rooftops stretch toward winding rivers under soft skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 62, "caption": "Mist drapes the rolling hills as daylight slowly unfolds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 63, "caption": "A warm cup resting against a vivid red backdrop.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 64, "caption": "Sunlight and shadows play across her thoughtful face.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 65, "caption": "Sunlight weaves through strands of hair, touching the fading day.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 29}
+{"photo_id": 66, "caption": "Under heavy skies, the valley breathes in muted tones.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 67, "caption": "The hills fold into shadows beneath a heavy sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 68, "caption": "A lone pier stretches into the muted horizon.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 9}
+{"photo_id": 69, "caption": "Rail tracks stretching ahead, framed by a soft morning haze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 71, "caption": "An empty swing embraces the calm light by the shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 72, "caption": "A small world of grasses caught in the morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 73, "caption": "Leather fingers cradle the worn ball, ready for the play.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 74, "caption": "The city skyline rises above calm waters under a clear morning sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 75, "caption": "Clusters of ripe grapes hanging heavy beneath fading leaves.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 76, "caption": "A green bicycle rests against weathered wood and fading paint.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 77, "caption": "A wooden path stretches toward a distant thatched refuge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 78, "caption": "A weathered door stands steady, guarding stories untold.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 79, "caption": "A lone traveler follows the winding mountain path upward.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 81, "caption": "A shaded tunnel of leaves invites the earthbound steps.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 82, "caption": "Delicate blossoms bloom softly against a cool spring sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 83, "caption": "Dark pines hold the last light as the evening settles in.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 84, "caption": "A towering bridge glowing softly beneath a brooding sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 85, "caption": "A blue tractor carries the harvest beneath a wide sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 87, "caption": "A lone bench faces the restless water under soft light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 88, "caption": "Cars gather at the edge of the city's steady pulse.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 89, "caption": "Blades of grass reaching toward a soft, glowing sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 91, "caption": "The vintage camera held with careful, steady hands.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 92, "caption": "Scattered shells catch the sun's last warm glance.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 93, "caption": "A field of soft blooms beneath the vast, fading sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 94, "caption": "Morning light sifts through the blades, waking the earth gently.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 95, "caption": "Bare branches reach through the mist, holding the morning still.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 96, "caption": "A lone game controller waits, glowing softly in dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 98, "caption": "Soft heads of grass bow gently in the fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 99, "caption": "The weathered wheel holds stories of journeys long past.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 101, "caption": "Concrete fortress rising against a pale sky's calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 102, "caption": "Raspberries resting softly on weathered wood at dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 103, "caption": "Blue sneakers resting on wide grass under an open sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 104, "caption": "Catching quiet wishes out of an open sky.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 106, "caption": "Clusters of pink blossoms reach gently toward the open sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 107, "caption": "Green wheat stalks reach upward in the soft morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 108, "caption": "Two palms stand tall against the soft, endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 109, "caption": "Tall grasses catch the morning light as daybreak unfolds gently.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 111, "caption": "An old cruiser rests beneath the city's fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 112, "caption": "Tall grasses lean gently under the weight of a slow breeze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 113, "caption": "Steam rises gently from a warm cup in the morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 114, "caption": "The sky blushes softly beneath a fading storm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 115, "caption": "A layer of scattered rain resting on a dark surface.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 116, "caption": "Two tall cypress trees guard the path to a sunlit home.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 117, "caption": "Hands rise against a smoky stage, where music breathes fire.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 118, "caption": "Spiked blooms reaching out over a sunbaked valley.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 119, "caption": "A closed laptop waits beside a sleek white mouse.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 31}
+{"photo_id": 121, "caption": "Between light and dark, the mountain keeps its counsel.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 122, "caption": "The cathedral stands watch as the bridge reaches across still waters.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 123, "caption": "Raindrops gather slowly, holding stories on a dark surface.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 124, "caption": "A lone boat drifts gently on endless turquoise calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 125, "caption": "Dry branches frame a still lake beneath soft, rolling hills.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 126, "caption": "Light dances softly on the rippling surface of clear water.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 127, "caption": "Moss blankets the earth beneath young ferns reaching skyward.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 128, "caption": "Tall reeds sway gently as a lone sail drifts toward distant peaks.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 129, "caption": "Sitting still while the city and the tide move below.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 131, "caption": "A lone sail drifts beneath a pale, endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 132, "caption": "The last light melts into frozen patterns on the earth.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 133, "caption": "Two vintage cars rest beneath bright yellow shutters, time paused.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 134, "caption": "Iron veins stretch above ancient stone arches in soft light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 135, "caption": "Dark waves rise and fall beneath a veil of mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 136, "caption": "Ancient stone towers rise, carved by time and wind.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 137, "caption": "A tunnel of soft light drawing the eye inward.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 139, "caption": "A trio of seeds resting on a curled autumn leaf.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 141, "caption": "Sunlit hills roll slowly beneath an endless clear sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 142, "caption": "A grand ch\u00e2teau rises beneath a sky full of stories.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 143, "caption": "Scattered leaves trace the passage of an unseen breeze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 20}
+{"photo_id": 144, "caption": "Under a shadowed pier, waves break with restless grace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 145, "caption": "Strings wound tight, ready to sing their first note.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 146, "caption": "A lone tricycle waits, locked in time on the curb.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 147, "caption": "The restless sea meets a pebble shore under a brooding sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 149, "caption": "A distant horizon glows beneath a vast, dark sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 151, "caption": "The sun spills over the horizon, softening the empty road.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 152, "caption": "A single drop rests on soft purple petals in shadowed bloom.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 153, "caption": "Rows of empty chairs bathed in late afternoon light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 154, "caption": "Figures dissolve into the mist where sea and sky embrace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 155, "caption": "Rusty rails stretch toward palm trees and endless waves.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 156, "caption": "A handprint and a footprint, frozen in warm sand.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 157, "caption": "A lone skateboard rests against the wall beneath a patterned cloth.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 158, "caption": "Hands rise like shadows beneath beams of vivid light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 159, "caption": "A single drop clings to the edge of a green leaf.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 161, "caption": "A fallen log cloaked in moss, resting among autumn leaves.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 162, "caption": "The ocean's edge meets sunbaked earth beneath a sprawling sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 163, "caption": "Sunlight filters through leaves onto the quiet garden table.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 164, "caption": "Sunlight warms the old stone facades beside the gentle river.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 165, "caption": "A vast field ripens under the endless summer sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 166, "caption": "A winding river cuts through shadowed hills under a gray sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 167, "caption": "Sunlit leaves rest gently, echoing the slow fade of autumn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 168, "caption": "Massive stones hold silent stories beneath a vast sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 169, "caption": "Two dogs trace hidden stories beneath the morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 171, "caption": "Raindrops hold the city lights in a soft blur.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 172, "caption": "A weathered pier stretching into an endless gray mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 173, "caption": "A lone runner chasing light through the city's haze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 174, "caption": "A lone hot air balloon drifts above emerald palms and earth.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 175, "caption": "The clock's hands meet, marking the cusp of change.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 176, "caption": "The lighthouse stands steady beyond the calm, endless sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 177, "caption": "A lone hiker stands where earth meets the endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 178, "caption": "Raindrops cling to glass, blurring the city's restless pulse.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 179, "caption": "Waves collide with rugged stones under a soft morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 181, "caption": "Between wooden slats, the city's light softly hums.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 182, "caption": "Curving road beneath towering blades turning with the breeze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 183, "caption": "An old Volkswagen van cruises with stories etched in its paint.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 184, "caption": "A desert dune bathed in soft light beneath a starry sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 185, "caption": "Endless grains stretch beneath a sky fading to dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 186, "caption": "A lonely road fades into the soft embrace of fog.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 187, "caption": "Frosted grass meets the shadowed path beneath a pale dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 188, "caption": "A soft dusting of snow settles on the sleeping rooftops.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 189, "caption": "Raindrops gather like scattered jewels on the green leaf.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 191, "caption": "The winding road curves beside mountains bathed in gentle light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 192, "caption": "Silhouettes linger beneath soft light, framed by a vast window.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 193, "caption": "Ancient stone towers rise above stripes of freshly mown grass.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 27}
+{"photo_id": 194, "caption": "A weathered dock meets the mist where sky and water blend.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 195, "caption": "Strings of light guide the empty cobblestone path through night.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 196, "caption": "A lone vehicle rests where footprints fade into sand.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 197, "caption": "Tracks vanish into the forest's edge beneath a wide, clear sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 38}
+{"photo_id": 198, "caption": "Shadows stretch across the rolling hill under a pale sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 199, "caption": "A weathered path opens to the endless sea and sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 201, "caption": "Glasses resting on a closed laptop, waiting for the next thought.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 40}
+{"photo_id": 202, "caption": "Sunlight breaks through the trees, painting the empty road.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 203, "caption": "A lone figure stands by the bike, facing the calm sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 204, "caption": "Rails stretching toward the distant hills under an open sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 206, "caption": "Bare trees stretch long shadows across a sunlit field.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 208, "caption": "Light filters through broken glass, framing the wild green beyond.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 209, "caption": "Three friends emerge from darkness into the light beyond.", "source": "teacher", "status": "", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 30}
+{"photo_id": 211, "caption": "A wooden cabin boat rests gently beneath a sea of ropes.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 212, "caption": "A lone bicycle basket catching the soft morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 213, "caption": "Where the cold earth meets the soft hues of dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 214, "caption": "A grand dome anchors the city's steady pulse below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 215, "caption": "The endless stretch of sand meets a pale, calm sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 216, "caption": "A narrow path winds through moss and fallen leaves.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 217, "caption": "An old dock surrenders to time, bending over still waters.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 27}
+{"photo_id": 218, "caption": "A calm sea beneath a sky heavy with distant rain.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 219, "caption": "Where the wild walks its own road.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 221, "caption": "Sunlight slices through the narrow city canyon walls.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 222, "caption": "Sunlight breaks through clouds, casting shadows on the dunes.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 223, "caption": "City lights dissolve into soft orbs as night descends.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 225, "caption": "Steam rises softly from the glass pot, waiting to pour warmth.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 227, "caption": "Rail tracks disappear into a mist where the forest exhales.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 228, "caption": "Hay bales rest in a soft haze where earth meets sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 40}
+{"photo_id": 229, "caption": "A winding path through trees lost in thick morning mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 231, "caption": "Layers of rugged peaks fading softly into the distant haze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 232, "caption": "A lone streetlight glowing through a gentle snowfall.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 233, "caption": "Two parallel tracks stretch into the unknown horizon.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 9}
+{"photo_id": 234, "caption": "The Eiffel Tower fades into mist above a timeless Parisian street.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 235, "caption": "A towering mountain guards the lonely house beneath its gaze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 236, "caption": "A lone cluster of homes beneath a brooding cliff sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 237, "caption": "Eyes full of wonder, a black coat blending with shadows.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 238, "caption": "A towering cityscape stretches beneath an overcast sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 239, "caption": "Held gently, a fragile globe of scattered hopes ready to fly.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 241, "caption": "A narrow path divides the hill under a pale sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 242, "caption": "Tracks lead onward beneath the city's glow and fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 243, "caption": "A lone tree stands guard as mist swallows the mountainside.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 244, "caption": "Pelicans rest along the weathered pier, eyes on the endless sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 15}
+{"photo_id": 247, "caption": "The vast red slope meets sparse green life under clear skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 248, "caption": "A lone cactus holds its quiet geometry in soft light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 31}
+{"photo_id": 249, "caption": "Under a blanket of stars, the bridge hums soft light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 251, "caption": "A winding path through hills bathed in soft, shifting light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 252, "caption": "Steel, grease, and the promise of motion.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 253, "caption": "A quiet patch of earth where stone and grass meet.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 32}
+{"photo_id": 254, "caption": "A tunnel of shadows arches over the empty road.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 255, "caption": "A lone path stretches toward barren branches under a pale sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 256, "caption": "Snow-clad peaks hold the cold breath of a fading winter.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 257, "caption": "City lights flicker softly beside a river's steady flow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 258, "caption": "A small flock tracing slow arcs against the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 259, "caption": "A lone figure watches the city breathe across the water.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 261, "caption": "The dune divides light and shadow with sharp precision.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 263, "caption": "An old car rests beneath a soft blanket of snow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 264, "caption": "A lone post stands guard over smooth stones and still water.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 265, "caption": "The sun dips low beyond the highway's steady pulse.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 266, "caption": "A lone ship drifts softly between sea and sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 267, "caption": "A misty shore where few wander near the water's edge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 36}
+{"photo_id": 268, "caption": "A weathered white gate opens to the endless shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 34}
+{"photo_id": 269, "caption": "Seagulls perched on weathered stone watch the endless sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 271, "caption": "A lone boat cuts through the restless sea under brooding skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 272, "caption": "Clouds drift softly above the layered mountain silhouettes.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 273, "caption": "The river holds the city's edge in soft, fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 274, "caption": "Neon towers rise as night crowds pulse below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 275, "caption": "A lone seagull stands poised against pale sky and sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 276, "caption": "Steps fading into mist, a path lost to the unknown.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 277, "caption": "A narrow path through tall grass beneath a fading moon.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 278, "caption": "The road bends into shadow beneath the rugged cliff face.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 279, "caption": "The ocean's edge blurs into soft, endless gray.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 281, "caption": "A skateboarder defies gravity beneath a palm-lined sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 282, "caption": "A lone reader finds calm beneath mist-draped pines.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 283, "caption": "The city unfolds beneath a haze, endless and alive.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 284, "caption": "Old tools and ropes hanging where stories are kept.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 287, "caption": "A narrow path winds through green slopes beneath brooding clouds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 288, "caption": "Tall spires rise above warm rooftops under a soft midday sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 289, "caption": "Bare branches arch over a quiet path toward the fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 37}
+{"photo_id": 291, "caption": "Two figures disappear into the mist among tall, fading grasses.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 292, "caption": "A red onion split open, surrounded by fresh herbs and peppercorns.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 15}
+{"photo_id": 293, "caption": "A quiet pier stretches into the misty mountain lake.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 294, "caption": "A lone figure wrapped in light gazes beyond the rocky edge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 295, "caption": "Waves fold gently over dark stones, tracing the shore's edge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 296, "caption": "Snow dusts the jagged peaks beneath a vast, endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 297, "caption": "Steel giants stand still beneath a soft, endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 299, "caption": "Sunlight splits the towering spire between old stone facades.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 301, "caption": "Leaves gather quietly along the edge of a worn path.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 36}
+{"photo_id": 302, "caption": "A lone marker stands steady against the endless sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 304, "caption": "Fingers glide over sliders, shaping the sound's flow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 305, "caption": "Delicate white blossoms catch the soft light of spring.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 306, "caption": "A single water lily opens gently on dark stillness.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 307, "caption": "The worn wooden floor tells stories of footsteps long passed.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 308, "caption": "Clothes sway gently above an empty cobblestone street.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 309, "caption": "A single leaf glows softly in the morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 311, "caption": "Evening light softens the wooden chair by the window.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 312, "caption": "A wooden dipper lifts thick honey from the jar's dark depths.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 313, "caption": "Mist drapes softly over the endless fields at dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 314, "caption": "The empty road bends gently through endless sand and sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 315, "caption": "Concrete towers framed by climbing green, reaching for the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 316, "caption": "A wooden path stretches forward beneath soft, hazy skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 317, "caption": "The wooden pier stretches toward the calm, endless sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 318, "caption": "The Eiffel Tower stands tall as a lone bird crosses the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 319, "caption": "A steady hand cradles memories yet to be captured.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 321, "caption": "Light breaks through the clouds, casting hope over the cityscape.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 322, "caption": "Sunlight spills over the worn cobblestones of the narrow street.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 323, "caption": "The sea curves gently beneath cliffs dressed in autumn hues.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 324, "caption": "A winding dirt path leads deeper into the shaded forest.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 325, "caption": "Bare feet on soft grass, caught between light and shadow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 326, "caption": "A warm cup of ginger tea soothing the morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 327, "caption": "The moon rises over rugged peaks touched by lingering snow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 328, "caption": "Empty chairs drift slowly above a snow-blanketed slope.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 329, "caption": "Rocks resting beneath the still surface, shadows deepening.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 331, "caption": "A lone figure waits beneath steel beams and cloudy skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 334, "caption": "A lone figure carrying music across an endless desert.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 335, "caption": "A winding dirt road curves through the quiet forest.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 30}
+{"photo_id": 336, "caption": "Locks hang heavy with promises tied by a red thread.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 337, "caption": "Waves of ripe grain stretch under a brooding sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 338, "caption": "A lone figure shrouded in gray watches the restless sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 339, "caption": "A winding path through shadowed woods catches a stray light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 341, "caption": "A single hand reaches out, tracing unseen paths.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 342, "caption": "Amid the city rush, a traveler waits for the flow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 343, "caption": "A stone archway frames the wild heart of the forest beyond.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 344, "caption": "A cityscape veiled in golden haze beside shimmering water.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 36}
+{"photo_id": 345, "caption": "The subway blurs past, a fleeting frame of city life.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 347, "caption": "Tall grasses bend toward the restless sea under a pale sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 348, "caption": "Endless motion beneath glass and steel, a city's pulse.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 349, "caption": "A lone figure rests by the water, city shadows fading.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 351, "caption": "Lanterns float above wet streets where bicycles rest.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 352, "caption": "Streams of light curve through the night, tracing endless journeys.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 353, "caption": "Mist settles softly over the darkened forest and rolling hills.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 354, "caption": "Sunlight traces the cables as the bridge breathes beneath feet.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 355, "caption": "A row of vintage cameras holding stories in their lenses.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 356, "caption": "A lone surfboard waits beside the endless, misted shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 357, "caption": "The alarm clock waits, caught between time's steady pulse.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 358, "caption": "Steel veins crisscross in the heart of the towering frame.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 361, "caption": "A single step on wooden planks beneath towering pines.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 362, "caption": "Sunlight fractures through clouds, casting long shadows on the shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 363, "caption": "Lines of steel and wire stretch toward the distant cityscape.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 364, "caption": "A plane waits patiently as the ground crew prepares its path.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 365, "caption": "Steam rises softly from a warm cup beside a fading bloom.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 366, "caption": "The quiet rhythm of keys and a warm cup nearby.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 34}
+{"photo_id": 367, "caption": "A hand holds a Kindle, words glowing softly in dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 368, "caption": "Sunlight spills over distant peaks, softening the valley below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 369, "caption": "Sunlight warms the weathered walls and narrow balconies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 371, "caption": "City buses and cars thread through the late afternoon calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 372, "caption": "A lone lifeguard tower watches over the calm, endless sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 373, "caption": "Capturing the river's winding path through the cityscape.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 374, "caption": "The sea stretches wide, meeting the shore's calm curve.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 375, "caption": "A figure cloaked in shadow among soft white blooms.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 376, "caption": "Yellow taxis hold the street as the city pulses around them.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 377, "caption": "Snow-crowned peaks hold the calm beneath a starry sweep.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 26}
+{"photo_id": 378, "caption": "Two figures framed by glass, watching a city breathe.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 379, "caption": "A lone road stretches through the bleak, endless expanse.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 381, "caption": "A vast lake reflects the calm sky beneath distant hills.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 382, "caption": "Tail lights flicker like fireflies caught in the city's pulse.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 383, "caption": "Six jets carve a silent path through the hazy sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 36}
+{"photo_id": 384, "caption": "The restless dance of waves under a cool, fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 385, "caption": "The calm water stretches toward distant hills beneath a soft sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 386, "caption": "Climbing the rocky slope, above a sea of clouds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 387, "caption": "A winding path curves gently beneath a vast, clear sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 388, "caption": "Tall grasses bend gently, bathed in the soft evening glow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 389, "caption": "A single step rises, echoing on worn yellow lines.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 391, "caption": "A lone tower pierces the dusk, city lights awakening below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 392, "caption": "The red bridge stands steady beneath a soft, glowing sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 393, "caption": "Green slopes hold fading snow in the hush of early spring.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 395, "caption": "The hum of conversation blends with the rich scent of coffee.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 396, "caption": "People blur into motion beneath the vaulted tunnel of light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 397, "caption": "Sunlit facades cling to the cliff, holding stories high.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 398, "caption": "A crowded street narrows beneath the fading afternoon light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 399, "caption": "A lone figure bathed in the warm glow of sunset.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 401, "caption": "A colorful hot air balloon begins its slow ascent into dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 402, "caption": "The city's heartbeat slows as sunlight floods the street.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 403, "caption": "A slow machine in a hurried world, still keeping its pace.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 404, "caption": "Waves collide with jagged rocks in a restless dance.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 405, "caption": "A narrow street hums with life outside a fish and chip shop.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 31}
+{"photo_id": 406, "caption": "The mountain's dark face emerges through swirling veils of mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 407, "caption": "Fingers cradle fleeting sparks that burst into light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 408, "caption": "The train glides toward the sunset through the city's pulse.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 409, "caption": "A cyclist passes beneath aged stone and faded green glass.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 411, "caption": "The city rises tall, bathed in the soft morning haze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 412, "caption": "Pine shadows stretch across a still, mirrored lake.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 413, "caption": "Sunlight weaves through delicate plants, warming the fading day.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 415, "caption": "The iconic sign basks in the soft glow of dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 416, "caption": "Sunlight spills over a misty ridge, softening the dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 417, "caption": "The city stretches wide, bathed in the last amber light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 418, "caption": "Through the steel cross, a distant city skyline waits.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 419, "caption": "Two vintage trams curve gently through sunlit cobblestones.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 421, "caption": "Figures drift along the misty shore beneath heavy skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 423, "caption": "Snow-laden evergreens stand tall beneath a soft, glowing sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 424, "caption": "The forest deepens as the hills fade into soft light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 425, "caption": "A gentle scatter of coffee beans catching the morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 20}
+{"photo_id": 426, "caption": "Mist weaves through the valley as mountains hold the dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 427, "caption": "Palm trees sway gently under the fading light of dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 428, "caption": "Sunlight filters through leaves onto a quiet street corner.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 429, "caption": "A cup full of ripe raspberries catching soft morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 431, "caption": "A warm cup waits beside the clink of a brass bell.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 432, "caption": "The river winds through the fading light of dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 433, "caption": "The bear's gaze holds the weight of ancient forests.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 434, "caption": "A weathered dock reaches toward still waters and towering peaks.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 435, "caption": "A vintage camera rests, waiting to capture fleeting moments.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 20}
+{"photo_id": 436, "caption": "The red bridge stretches into the mist over calm waters.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 437, "caption": "Sunlit terrace hums with chatter beneath brick and balcony.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 439, "caption": "The city's silhouette stretches beneath a fading sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 441, "caption": "The city hums as shadows stretch toward evening.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 442, "caption": "Fingers tracing the path through a sprawling city map.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 443, "caption": "Mist drapes the forest like a soft, shifting veil.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 444, "caption": "Curved shelves hold endless stories beneath soft light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 20}
+{"photo_id": 445, "caption": "A quiet workspace lit by soft window light and gentle screens.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 37}
+{"photo_id": 446, "caption": "A lone swimmer drifts beneath a scattered starfield.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 447, "caption": "A lone figure stands where water meets towering mountains.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 448, "caption": "A cluster of rooftops basks in the soft afternoon light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 449, "caption": "Two figures lie still beneath a soft, clouded sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 451, "caption": "Faded letters reach skyward under a quiet afternoon.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 34}
+{"photo_id": 452, "caption": "Fingers raised in rhythm as voices fill the smoky air.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 453, "caption": "A lone guitar hums beneath the spotlight's embrace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 454, "caption": "A vintage camera held gently, ready to capture moments.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 455, "caption": "Boots planted firmly on a rocky edge beneath a misty sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 456, "caption": "Reeds sway softly as a lone sail drifts beneath mountains.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 457, "caption": "Ships drift like shadows on a mist-covered sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 458, "caption": "A rugged path winding through hills under a soft gray sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 459, "caption": "Morning light spills softly over dew-kissed grass.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 461, "caption": "Mountains retreat into mist as the sea holds its breath.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 464, "caption": "An open book, a closed notebook, and dried flowers resting.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 465, "caption": "A solitary mountain peak emerges from swirling mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 9}
+{"photo_id": 466, "caption": "A gentle stream weaving through the shadowed forest.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 467, "caption": "The ocean fades into mist, endless and unnamed.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 468, "caption": "A field of soft yellow blooms under a lone tree's watch.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 469, "caption": "Two figures in a canoe drift through the misty stillness.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 471, "caption": "Tall pines rise steadily above a lush, untouched undergrowth.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 472, "caption": "Evergreens emerge through layers of drifting morning mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 473, "caption": "A lone figure gazes over the mist-tinged water's edge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 15}
+{"photo_id": 474, "caption": "A winding road embraces the edge of still waters.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 475, "caption": "The mountain's peak swallowed by the slow, creeping fog.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 476, "caption": "Sunlight filters through towering pines, casting gentle shadows.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 477, "caption": "A lone tree stands rooted in the vast, still water.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 478, "caption": "Old rails swallowed slowly by the green embrace of time.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 479, "caption": "A winding path through sunlit hills beneath soft clouds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 481, "caption": "A thin veil of mist drifts over the still forest lake.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 482, "caption": "Mist lingers over the river carved between rolling autumn hills.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 483, "caption": "Dark cliffs stand firm as restless waves carve their path.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 484, "caption": "A lone figure stands watch over the vast mountain ridge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 485, "caption": "Cliffs fade into the mist as waves gently reshape the shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 486, "caption": "An old typewriter waits for stories yet to be told.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 487, "caption": "Sunlight filters through tall grass, swaying with gentle rhythm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 488, "caption": "A vibrant bowl of roots, herbs, and fiery spice.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 491, "caption": "Tools laid out like memories of hands that built.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 492, "caption": "Dandelion clocks catch the last light of a fading day.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 493, "caption": "Soft oats, sweet berries, and nowhere to rush.", "source": "gold", "status": "ok", "problems": [], "attempts": 0, "tokens_in": 0, "tokens_out": 0}
+{"photo_id": 494, "caption": "A solitary figure and her dog, touched by a shaft of light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 495, "caption": "A dusty machine rests in shadowed stillness, forgotten time.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 496, "caption": "The city skyline awakens beneath a vast, clear sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 497, "caption": "A bowed head beneath restless strands against a pale sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 498, "caption": "Towering pines stretch skyward, brushing the soft light above.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 26}
+{"photo_id": 499, "caption": "Figures linger at the pier's edge beneath a fading sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 501, "caption": "The calm sea meets soft pastel skies at day's edge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 502, "caption": "Long shadows stretch across a soft forest floor bathed in light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 503, "caption": "Sunlight carves shadows on the towering red steel.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 504, "caption": "A lone hand holds a silent phone at the table's edge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 39}
+{"photo_id": 505, "caption": "A lone figure watches day dissolve into night's embrace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 506, "caption": "Water tumbles with fierce grace into the mist-shrouded gorge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 507, "caption": "A deep river carves its way through ancient stone.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 508, "caption": "Light pours through towering arches, lifting voices in reverent harmony.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 509, "caption": "Water pouring with endless force into the mossy depths below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 26}
+{"photo_id": 511, "caption": "A narrow river carves its path through towering mossy cliffs.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 512, "caption": "Floating in milky waters beneath a sky heavy with steam.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 513, "caption": "An afternoon paused in warm light and quiet reflection.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 34}
+{"photo_id": 514, "caption": "A sturdy white truck parked beneath soft afternoon light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 20}
+{"photo_id": 515, "caption": "The hollow fuselage rests, a ghost on the barren earth.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 516, "caption": "Rocks standing firm as restless waves trace the shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 517, "caption": "Sunlight warms the orange tree, heavy with ripe fruit.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 518, "caption": "Sunlight filters through towering pines onto a mossy forest floor.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 519, "caption": "A winding road leads through mountains under a vast sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 521, "caption": "The wooden pier stretches toward the endless, calm horizon.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 522, "caption": "A city avenue framed by green branches, reaching skyward.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 523, "caption": "Layers of ancient earth rise beneath a pale morning sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 524, "caption": "The platform waits as the sun draws the rails into light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 525, "caption": "A small group ascends the vast, shifting sand dune.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 526, "caption": "A collection of vintage curiosities rests on warm wood.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 527, "caption": "A compass resting beside leather and iron, ready to draw.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 528, "caption": "A stack of bold words urging movement on a wooden desk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 529, "caption": "Sound waves waiting to fill the room with stories untold.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 531, "caption": "Old lenses and folded memories resting in stillness.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 532, "caption": "A quiet desk waits, where ideas will soon take shape.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 533, "caption": "Faded rulers laid out like quiet memories on wood.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 34}
+{"photo_id": 534, "caption": "A worn leather journal rests beside a black ruler on wood.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 535, "caption": "A row of colors hanging beneath the watchful calendar.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 536, "caption": "Waves crash over the edge, blurring the boundary of the pool.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 15}
+{"photo_id": 537, "caption": "A single streak of light cuts through the endless stars.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 538, "caption": "A solitary bird cuts through the heavy mountain mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 539, "caption": "Snowflakes drift past a frosted window into an empty room.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 541, "caption": "A lone diver explores the shadowed depths below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 542, "caption": "Cattle graze beneath heavy skies as rain threads the horizon.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 543, "caption": "A lone traveler pauses beneath towering trees wrapped in mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 544, "caption": "Mist drapes the hills in a soft, endless embrace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 545, "caption": "Statues stand guard as dawn's mist cloaks the ancient bridge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 546, "caption": "Sunlight carves gentle patterns through ancient stone arches.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 547, "caption": "The last light stretches across snowy peaks and shadowed pines.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 548, "caption": "A lone figure bathed in the warm flicker of firelight.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 549, "caption": "A winding guardrail guides the road into dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 551, "caption": "A lone van stirs dust beneath a fading sun.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 552, "caption": "Mountains drift like distant dreams above a restless sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 553, "caption": "Empty benches gather autumn's scattered gold beneath fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 554, "caption": "Strings of stone and steel reaching into a pale sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 555, "caption": "An abandoned wheel waiting for the road to remember.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 556, "caption": "A weathered barn rests beneath a blanket of distant stars.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 557, "caption": "The river rushes past ancient stones beneath a fading sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 558, "caption": "Mountains draped in winter's hush beneath a sprawling sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 559, "caption": "A snow-covered path framed by bare, frost-kissed trees.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 562, "caption": "Bare trees reach skyward beneath a shifting, cloud-filled sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 563, "caption": "A lone road stretches forward beneath watchful mountain peaks.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 564, "caption": "Light dances softly through the winding sandstone corridors.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 565, "caption": "Dark birds trace restless paths beneath the shrouded peak.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 566, "caption": "Green ridges slope beneath shifting clouds and distant peaks.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 567, "caption": "Stone edges catch the last light beneath a soft forest veil.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 568, "caption": "Sunlight threads through tall pines over empty picnic benches.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 569, "caption": "A winding path beside a river reflecting autumn's glow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 571, "caption": "Where patches of snow yield to the slow green return.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 572, "caption": "Mountains shrouded in mist, where snow meets rugged earth.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 573, "caption": "Water falls like a silver thread along the mossy cliff.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 574, "caption": "A towering cliff stands guard over the scattered shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 575, "caption": "The mountain's peak emerges through mist, mirrored in still waters.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 576, "caption": "Bridges and highways stretch like veins beneath the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 577, "caption": "A lone stag steps softly through the edge of the forest.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 579, "caption": "City lights blur into a river of moving stars at night.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 581, "caption": "Jellyfish drifting like slow dancers in a blue dream.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 582, "caption": "Eyes sharp beneath winter's breath, the coyote moves unseen.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 583, "caption": "A soft ocean of clouds stretching toward the pale sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 584, "caption": "A small herd stands watch over windswept, rolling green hills.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 585, "caption": "A sea of white fills the stands beneath the bright sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 586, "caption": "Empty ski lifts stretch over a sea of clouds at dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 588, "caption": "A wooden pier stretches into the calm sea under soft clouds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 32}
+{"photo_id": 591, "caption": "A rugged cliff meets the soft embrace of drifting clouds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 593, "caption": "A young tiger rests, caught between shadow and cage.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 594, "caption": "A lone boathouse stands steady beneath a vast, starry sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 15}
+{"photo_id": 596, "caption": "Three friends rest on weathered planks beneath soft afternoon light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 40}
+{"photo_id": 598, "caption": "The bow cuts through still water beneath taut, glinting steel.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 599, "caption": "Mist drapes the lake as rugged peaks hold the dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 602, "caption": "A silhouette leans into the fading light of day.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 603, "caption": "Waves meet rugged cliffs under a vast, clear sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 604, "caption": "Fitting into worn leather boots as the afternoon fades.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 605, "caption": "The dashboard holds stories of journeys paused and memories kept.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 606, "caption": "A weathered path leads through wild grass to restless waves.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 607, "caption": "A lone figure wades into the endless evening sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 608, "caption": "Waves collide with pillars, a rhythm beneath the pier.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 609, "caption": "A bed of smooth stones resting beneath restless waves.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 611, "caption": "Seagulls take flight above swans resting by the shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 612, "caption": "Waves collide with dark stones, bursting into white spray.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 613, "caption": "Red towers vanish slowly into morning mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 8}
+{"photo_id": 614, "caption": "White waves unravel against the dark, restless sea below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 615, "caption": "A few fish glide beneath the shifting dance of light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 616, "caption": "Beneath the vast steel canopy, echoes of journeys unfold.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 617, "caption": "A towering crane leans into the calm, icy harbor.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 618, "caption": "A lattice dome stretches endlessly over the ancient stone.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 619, "caption": "A red call box stands against a faded crowd mural.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 621, "caption": "Underneath the bridge, concrete arches frame the distant skyline.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 622, "caption": "Sunlight spills over coastal homes where ocean meets the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 623, "caption": "Red steel arches vanish into the soft morning mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 625, "caption": "Empty chairs gather around the table, waiting for stories.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 626, "caption": "A lone lighthouse stands guard beneath towering cliffs.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 9}
+{"photo_id": 627, "caption": "A tangled harvest of green beans resting in soft light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 628, "caption": "A vintage camera held steady, ready to capture stories.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 629, "caption": "The Leaning Tower stands steady against a soft evening sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 631, "caption": "A single drop reflects the fragile bloom of a dandelion.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 633, "caption": "A solitary figure absorbs sunlight and stories beneath tall trees.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 634, "caption": "Pines emerge softly from the morning mist's embrace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 635, "caption": "Empty enamel mugs gather softly in the morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 637, "caption": "The dock's worn edge meets the calm stretch of water.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 638, "caption": "Where the shore curves beneath a sky stretched wide and clear.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 639, "caption": "A pale Ferris wheel turns slowly beneath a clear sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 641, "caption": "An empty lifeguard tower watches over the fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 642, "caption": "Sunlight filters through the sail, lifting the boat forward.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 643, "caption": "A lone surfboard rests as the sun dips beneath the waves.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 645, "caption": "Tall palms sway gently beneath a soft, fading sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 646, "caption": "Sunlight dances through long hair, chasing the fading day.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 648, "caption": "A lone vehicle rests where sunlight filters through towering pines.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 649, "caption": "Dry grass bends softly beneath the slow afternoon sun.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 651, "caption": "Mist drapes the rugged mountain, softening its sharp edges.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 27}
+{"photo_id": 652, "caption": "A fragile leaf clings to branches in the fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 653, "caption": "Sunlight spills over the shore where footprints fade away.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 654, "caption": "Beneath a tapestry of stars, silhouettes hold their breath.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 655, "caption": "A weathered blue van rests beneath dense, shadowed trees.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 656, "caption": "A lone figure dances with shadows across the barren earth.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 657, "caption": "A distant statue rises through mist over restless waters.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 658, "caption": "Rocky cliffs hold the sea's edge beneath a brooding sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 659, "caption": "A steadfast gaze beneath thick fur, ready to roam.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 661, "caption": "A lone figure holds a camera, facing the still waters.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 662, "caption": "White shoes stand steady on a path veiled in mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 663, "caption": "Steel towers rise above the restless tide, holding steady.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 664, "caption": "A sharp peak emerges through soft clouds at dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 665, "caption": "A weathered stone wall guards the edge of misty mountains.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 666, "caption": "Tall bamboo towers stretch toward a bright, dappled sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 667, "caption": "A lone runner embraces the road beneath a fading sun.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 668, "caption": "A sleek workspace where time and tasks align.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 28}
+{"photo_id": 669, "caption": "A lone figure wrapped in warmth faces the soft gray sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 671, "caption": "A weathered pier stretching over the shallow, shifting tide.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 672, "caption": "Rows of worn shoes on a slow-moving city bus.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 31}
+{"photo_id": 674, "caption": "A handful of dark grapes, heavy with summer's memory.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 675, "caption": "The restless sea greets the shore beneath a fading sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 676, "caption": "Snow drapes the rugged peaks above a forest's dark embrace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 677, "caption": "Four towering walls frame a pale, endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 30}
+{"photo_id": 678, "caption": "Two figures stand beneath towering peaks and open skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 679, "caption": "A spiral staircase curves inward, framing a distant light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 681, "caption": "The night sky sprinkled with stars above sleeping trees.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 682, "caption": "A slender arch reaching skyward, slicing the soft light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 683, "caption": "Stars trace slow arcs above the rugged mountain silhouette.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 684, "caption": "Beneath towering peaks, a small group journeys through the frost.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 685, "caption": "A lone figure perched above a sea of endless clouds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 686, "caption": "A river market stirs as bowls fill with fresh flavors.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 687, "caption": "A rain-speckled viewer gazes out toward the endless sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 688, "caption": "A winding road beneath heavy clouds and lush green hills.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 689, "caption": "The pier waits as a lone bird glides through fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 691, "caption": "A single cup warms the morning beside soft linens.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 692, "caption": "Light floods the grand hall where countless lives briefly intersect.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 693, "caption": "A red giant reaching through the morning mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 9}
+{"photo_id": 694, "caption": "Empty seats line the aisle, waiting for the next journey.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 695, "caption": "Two figures bathed in the last light of a fading day.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 696, "caption": "A single tulip rises, glowing softly among green leaves.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 698, "caption": "A tree's shadow mingles softly with the water's calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 699, "caption": "A shepherd and his dog guard the slow-moving flock.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 701, "caption": "Bluebonnets rise boldly beneath a soft, clouded sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 702, "caption": "Where towering cliffs meet the restless sea and sand.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 703, "caption": "A faint rainbow arches over the city's waking skyline.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 704, "caption": "Bamboo stalks stretch skyward, weaving light through green.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 705, "caption": "A lone bird slips through the amber haze of dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 715, "caption": "The ocean holds the last light of a fading day.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 716, "caption": "A restless sea under a soft, fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 717, "caption": "Yellow wildflowers lean toward the endless sea under a vast sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 718, "caption": "A lone coyote pauses, eyes meeting the shadowed woods.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 719, "caption": "Under a sky scattered with stars, the old chapel stands still.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 27}
+{"photo_id": 721, "caption": "The sea holds its breath beneath a fading twilight sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 722, "caption": "The sun struggles to break through the heavy morning haze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 723, "caption": "Stars flicker behind drifting veils of cloud in the night sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 724, "caption": "Northern lights ripple softly above a snow-dusted forest.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 726, "caption": "A lone figure in red, framed by falling snow and bare trees.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 727, "caption": "Dusty earth fades into mist, where green shadows hold their ground.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 728, "caption": "A lone cottage stands beneath a wide, overcast sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 729, "caption": "The old baler hums as hands pause in the summer field.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 731, "caption": "A lone bird glides through the mist over rugged cliffs.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 732, "caption": "Rocks cradle a still pool beneath a pale, endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 733, "caption": "Above the clouds, the sky opens into endless calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 735, "caption": "Mist clings to towering cliffs, guarding the rushing river below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 736, "caption": "The Empire State stands tall as daylight fades to dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 737, "caption": "Tall shadows stretch between the city's towering stone giants.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 738, "caption": "A single calla lily leans toward a soft beam of light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 739, "caption": "Silent cabins trace the curve of an endless wheel.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 31}
+{"photo_id": 741, "caption": "A towering storm brews beneath the fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 742, "caption": "A steadfast figure rises, torch held high against the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 743, "caption": "The flatiron's sharp edge slicing through a calm sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 744, "caption": "A lone sailboat drifts beneath the towering bridge's shadow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 755, "caption": "Steam curls gently above a warm cup held in soft wool.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 756, "caption": "The tide brushes softly against the shore beneath the distant bridge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 757, "caption": "Two smiles meet softly in the rearview mirror.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 758, "caption": "A woven shawl draped gently in the evening light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 764, "caption": "Tall palms stand guard as morning light fades into the city.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 765, "caption": "A sliver of moon and star watch over the fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 766, "caption": "A rich sea of roasted beans waiting to awaken the day.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 767, "caption": "A lone road stretches beneath towering pines, endless and still.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 768, "caption": "Alone on the bench, watching clouds drift over dunes.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 769, "caption": "The dark mountains stand against a fading twilight sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 772, "caption": "A winding road disappears into a shadowed mountain tunnel.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 773, "caption": "A lone figure balances on the edge, embraced by vast cliffs.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 774, "caption": "The horizon blurs where the deep blue water meets sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 775, "caption": "A lone figure rests as light streams through dust-filled air.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 776, "caption": "Leaves caught midair, dancing in the soft autumn light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 777, "caption": "Bathed in fading light, she watches the day dissolve.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 778, "caption": "Sunlight wraps around a dancing figure in the meadow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 779, "caption": "Ruins wrapped in mist, where ancient stones hold their breath.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 26}
+{"photo_id": 781, "caption": "A lone figure races through the stillness of Jane station.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 34}
+{"photo_id": 782, "caption": "An old man seated alone beneath the watchful cross.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 783, "caption": "A solemn gaze beneath a snowy, furred crown.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 784, "caption": "Delicate threads hold morning's fleeting pearls of mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 785, "caption": "Hands cradle tender new pine needles, fresh and green.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 786, "caption": "A lone figure stands where the forest stretches endlessly.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 787, "caption": "Waves pulse against dark rocks under a soft dawn light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 788, "caption": "A lone shorebird traces patterns in the glowing tide.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 789, "caption": "Sunlight drapes over spiny arms reaching toward the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 791, "caption": "Hot air balloons drift gently over sunlit, sculpted valleys.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 793, "caption": "A solitary cross stands against a sky heavy with clouds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 794, "caption": "A dark hill crowned with trees beneath a fading sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 795, "caption": "Evergreens climbing a rugged slope dusted in early frost.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 796, "caption": "Smooth stones resting in a line across the sunlit sand.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 34}
+{"photo_id": 797, "caption": "A red umbrella shelters from the soft city rain.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 798, "caption": "White petals unfold softly around a sunlit core.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 799, "caption": "Under the domes, a river of light flows swiftly beneath the bridge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 15}
+{"photo_id": 802, "caption": "Blueprints and tools tracing the edges of a new design.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 803, "caption": "A lone green sprout reaching through a velvet moss carpet.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 804, "caption": "A man leans into the steering wheel, lost in thought.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 805, "caption": "Tall pines stand in shadow beneath a pale, empty sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 27}
+{"photo_id": 806, "caption": "The mountain stands steady beneath a clear, endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 807, "caption": "A misty trail where earth and sky begin to blur.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 808, "caption": "Where earth and green meet, the promise of growth begins.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 809, "caption": "A lone waterfall slips quietly through the morning mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 811, "caption": "A sea of green crowns stretching endlessly beneath the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 813, "caption": "A vast ice wall mirrored in the still, cold water.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 814, "caption": "Jagged peaks rise, bathed in the soft light of dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 815, "caption": "Two hands framing the sun, holding warmth like a promise.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 816, "caption": "A captured horizon, held still within a glowing screen.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 817, "caption": "Feet dangling above the city, caught between vertigo and calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 818, "caption": "The statue stands tall, a beacon beneath the soft sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 819, "caption": "Under towering red doors, a lone figure carries stories forward.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 821, "caption": "Waiting as the blur of motion sweeps the platform past.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 822, "caption": "A mother's gentle hold beneath the city's rush.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 823, "caption": "Through the lens, a quiet story waits to be told.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 824, "caption": "A single pineapple standing tall beneath a bright sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 825, "caption": "The night sky spins quietly above the rugged cliffs.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 31}
+{"photo_id": 826, "caption": "A lone boat glides beneath bridges, embraced by soft light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 827, "caption": "A solitary peak beneath a sky full of ancient light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 828, "caption": "A burst of light blooms across the deepening sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 829, "caption": "A lone hoodoo stands guard beneath a sky of scattered clouds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 831, "caption": "Under a canopy of stars, the mountains stand aglow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 36}
+{"photo_id": 832, "caption": "A woman absorbed in the quiet world of pages.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 833, "caption": "A lone plane drifts above the city's ancient sentinel.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 834, "caption": "An old lamp casts warmth over quiet leather and wood.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 835, "caption": "Almond-crusted cookies rest beside spring blooms and lemon zest.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 836, "caption": "Fingers dance over strings, a melody born in joy.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 837, "caption": "A thoughtful gaze beneath the folds of a bulldog's face.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 838, "caption": "A mother's embrace, warmth amid the city's rush.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 839, "caption": "Riding free beneath the fading light of dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 32}
+{"photo_id": 841, "caption": "A lone swimmer cuts through dark water beneath heavy skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 842, "caption": "A wooden bridge fading slowly into the misty unknown.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 844, "caption": "Tall bamboo stalks rise steady through the shaded grove.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 845, "caption": "The sun dips low, painting the ocean with warm light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 846, "caption": "Inside the curling wave, light dances through liquid glass.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 847, "caption": "Two birds carve slow arcs through the fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 848, "caption": "Beneath the surface, a world bathed in deep blue calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 15}
+{"photo_id": 849, "caption": "A curved shoreline embraces the endless blue sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 9}
+{"photo_id": 851, "caption": "Terraced fields meet the endless blue of the sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 852, "caption": "The endless calm where sea and sky softly blend.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 853, "caption": "A lone rock stands steady beneath the soft evening sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 855, "caption": "A vertical rhythm in bright yellow steel panels.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 9}
+{"photo_id": 856, "caption": "Steam rises gently from the cup held by the suited figure.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 857, "caption": "City lights awaken under a sky painted with fire and dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 858, "caption": "Brown shoes pause on a sunlit sidewalk, shadows stretching long.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 859, "caption": "A lone bicycle rests against a sunlit brick wall.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 861, "caption": "An old screen rests forgotten beneath the open sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 862, "caption": "A cityscape stacked in layers, reaching toward soft skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 863, "caption": "A lone figure bathed in morning light and soft green calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 864, "caption": "Sunlight cuts through the city's sharp skyline and soft rooftops.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 865, "caption": "Rough stones meet the still sea beneath a soft dusk sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 866, "caption": "A solitary peak emerges as dawn brushes the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 867, "caption": "A weathered pier stretches into the calm, lavender dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 868, "caption": "The city fades into mist beneath a restless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 869, "caption": "A mountain peak bathed in starlight beneath endless skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 871, "caption": "Framed by shadowed stone, the sea holds its endless blue.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 872, "caption": "Mist drifts softly between towering peaks under a pale morning sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 873, "caption": "Mountains cradle the lake's glassy surface under a pale sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 874, "caption": "A figure arches beneath the surface, caught in drifting light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 875, "caption": "A lone boat drifts beneath a sky brushed with clouds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 876, "caption": "Mist weaves through the dense forest, softening the morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 877, "caption": "Silver birches stand tall as mist softens the forest's edge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 27}
+{"photo_id": 878, "caption": "Ancient branches twist through a mist-shrouded forest edge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 879, "caption": "A narrow bridge leads into the heart of dense forest.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 881, "caption": "A lone jellyfish drifts beneath the glowing surface.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 882, "caption": "A quiet pause with tea, a camera, and a silent phone.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 42}
+{"photo_id": 883, "caption": "A lone figure contemplates the mountain's mirrored solitude.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 884, "caption": "A lone rock balances under the vast, starry desert sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 885, "caption": "The steady click of keys waiting for stories to unfold.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 886, "caption": "A lone soccer goal stands quiet in the thick morning haze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 887, "caption": "Silent rows of windows hold countless untold stories.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 31}
+{"photo_id": 888, "caption": "An airplane slips through the silver edge of dusk clouds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 889, "caption": "Berries cloaked in frost, holding the chill of winter's breath.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 15}
+{"photo_id": 891, "caption": "A pale antler draped in flowing crimson against night.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 892, "caption": "The worn hood of a Plymouth, weathered by time.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 893, "caption": "A spiral of shadows and light bending toward the unknown.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 894, "caption": "A lone vicu\u00f1a stands watch over the highland lake.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 896, "caption": "The sun dips behind jagged rocks, setting the sea aflame.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 898, "caption": "The tower stands firm as twilight deepens around it.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 901, "caption": "The northern lights dance softly above a frozen, rugged wild.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 902, "caption": "Mountains burn softly beneath a sky on fire at dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 903, "caption": "A lone figure bathed in the galaxy's glowing embrace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 904, "caption": "A lone skateboarder catches light as day slips away.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 905, "caption": "Snow-clad peaks guard the still, icy waters below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 906, "caption": "The mountain's sharp edge catches the first light of dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 907, "caption": "Fragments of ice scatter like glass along the cold shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 908, "caption": "The cold peaks stand tall beneath a clear, endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 909, "caption": "The ocean rises gently, ready to break against the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 911, "caption": "A vast field under the endless watch of distant stars.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 912, "caption": "The ocean's restless dance beneath shifting light and shadow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 913, "caption": "A solitary rock rising from the endless blue sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 914, "caption": "The ocean swells under a pale sun, holding its secrets.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 915, "caption": "Rows of green tea bushes ripple softly across the hillside.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 916, "caption": "A winding road curves through towering pines beside still water.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 918, "caption": "The mountain's jagged crown pierces soft clouds and fading light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 919, "caption": "Tall pines rise from a soft, endless green carpet below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 921, "caption": "Mist drifts over the winding river threading through ancient woods.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 922, "caption": "Dark pines dissolve into the depths of creeping fog.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 923, "caption": "A winding path draped in fallen leaves and soft mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 924, "caption": "A narrow road splits the autumn forest's fiery embrace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 925, "caption": "Evergreen sentinels rise through the thick morning mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 926, "caption": "A lone figure fades into the soft embrace of mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 927, "caption": "Mist curls slowly over the rugged mountain's green crown.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 928, "caption": "A lone figure absorbs the thunderous grace of the waterfall.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 929, "caption": "Cliffs rise through the mist, holding secrets in their stone.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 931, "caption": "Mountains fold into the mist, fading like distant memories.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 932, "caption": "Fog drapes the forest, softening the edges of towering pines.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 15}
+{"photo_id": 933, "caption": "Mist rises from the earth, blurring the edge of green.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 935, "caption": "Eyes just above the surface, hidden by a cloak of green.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 936, "caption": "Concrete curves cradle the sky above the rusted facade.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 937, "caption": "A young mountain goat explores the rugged rocky ledge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 938, "caption": "Water pours like liquid silk over the jagged rocks below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 939, "caption": "The sharp edge of history cutting through the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 941, "caption": "A lone island drifts softly between sea and sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 942, "caption": "A sharp line divides light and shadow in stillness.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 943, "caption": "A stag stands through the golden haze of early dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 31}
+{"photo_id": 944, "caption": "A quiet path leads over steel into the deep forest.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 34}
+{"photo_id": 945, "caption": "An endless staircase climbs shadows on the brick facade.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 946, "caption": "A dark green door and window frame rest against sunlit stone.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 34}
+{"photo_id": 947, "caption": "Sunlight spills over white curves, framing distant hills.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 948, "caption": "A towering grid of windows stretching into endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 949, "caption": "Light pours down through the glass dome onto winding white curves.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 951, "caption": "A lone camera watches over vibrant stripes of color.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 952, "caption": "Beneath the arch, shadows curve into the night's embrace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 953, "caption": "Sunlight floods the hollow heart of a spiraling stone tower.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 954, "caption": "A quiet maze of stairs caught in soft, shifting light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 32}
+{"photo_id": 955, "caption": "Endless rows of green, carved by earth's steady hand.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 957, "caption": "Sunlight pierces the tall pines, weaving light through shadow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 26}
+{"photo_id": 958, "caption": "Green rosettes gather softly, thriving in clustered calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 959, "caption": "A sky blossoming with pastel bursts of fleeting light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 961, "caption": "The mountain's jagged peak pierces a swirling cloud above.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 962, "caption": "Waves catch the last light as seabirds glide above.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 964, "caption": "A winding road cuts through a vast, snowy expanse.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 965, "caption": "A lone runner passes beneath a bridge swallowed by mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 966, "caption": "Evergreens rise through the mist, guarding the mountain's edge.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 967, "caption": "A mechanical arm reaching out to the swirling aurora.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 969, "caption": "A lone figure stands where restless waves meet jagged rocks.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 971, "caption": "Frost clings to branches, softening the world beyond.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 972, "caption": "Skyscrapers vanish into the mist, reaching for the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 973, "caption": "The ocean rolls gently toward a palm-lined shore at dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 974, "caption": "A lone figure stands beneath the endless cosmic river.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 975, "caption": "Faded vines trace stories across the weathered brick and shutters.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 976, "caption": "Tulips bathed in the soft glow of a fading afternoon.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 27}
+{"photo_id": 977, "caption": "Beneath the mushroom's shade, delicate green tendrils reach.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 15}
+{"photo_id": 978, "caption": "A distant gaze through rain-speckled glass, caught between worlds.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 28}
+{"photo_id": 979, "caption": "Ancient stone rises beneath a vast, open sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 981, "caption": "The stars revolve in endless circles above the rugged earth.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 982, "caption": "Mist curls gently through the hills as autumn colors deepen.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 983, "caption": "Sharp angles cut the sky, shadows framing steel giants.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 984, "caption": "Light breaks through heavy skies to touch the rolling hills.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 985, "caption": "The city's silhouette dissolves into the soft dusk over water.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 986, "caption": "Waves break gently between two darkened stones at dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 987, "caption": "The horizon blurs as clouds drift beneath a soft dawn sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 988, "caption": "A winding road unfolds over hills, reaching into the mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 989, "caption": "Mist drapes the forest like a slow, unfolding secret.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 991, "caption": "The forest edge glows softly beneath a fading sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 992, "caption": "The mountain rests beneath a fading band of light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 993, "caption": "A winding road curves through sunlit grasses and mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 994, "caption": "The ocean breathes in soft layers beneath a fading sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 995, "caption": "Layers of leaves unfolding the slow passage of time.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 996, "caption": "A profile bathed in soft light, lost in thought.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 997, "caption": "Above a patchwork of trees, where earth meets endless blue.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 998, "caption": "A bundle of aged letters tied with care and time.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 999, "caption": "Three pears rest softly atop a cake, shadows deepening the quiet room.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 39}
+{"photo_id": 1001, "caption": "A child clings tight as footsteps fade into sand.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 1002, "caption": "Islands drift like scattered gold in deep, swirling blue.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 1003, "caption": "A lone fawn stands bathed in the soft morning light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 1004, "caption": "Two shadows meet beneath a shimmering snowfall.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 8}
+{"photo_id": 1005, "caption": "A leather jacket and scarf guard against the evening chill.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1006, "caption": "A figure and their dog watch the mist cradle the valley.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 1008, "caption": "Sunlight drapes over her resting form in gentle quiet.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 36}
+{"photo_id": 1009, "caption": "A solitary figure meets the ocean's endless embrace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 1011, "caption": "A lone canoe drifts beneath the fading light of trees.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 1012, "caption": "Two silhouettes watching the day stretch into green.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 1013, "caption": "A tender grip holds steady through the car window's frame.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 1014, "caption": "A silent gaze hidden beneath a drifting veil of gray.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 30}
+{"photo_id": 1015, "caption": "A vast fjord stretches beneath a sunlit rocky overlook.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1016, "caption": "Rugged cliffs bathed in the last warmth of day.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 1018, "caption": "A winding road threads through hills touched by soft light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1019, "caption": "The ocean breathes beneath a shifting, brooding sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1021, "caption": "Mist drapes the forest, softening the edges of dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 1022, "caption": "A lone tree stands beneath the shimmering northern lights.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 1023, "caption": "A cyclist leans into the curve, embraced by towering pines.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 1024, "caption": "Wings spread wide, the vulture descends with patient grace.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 1025, "caption": "A small guardian wrapped in warmth on a forest path.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1026, "caption": "Sunlight spills over endless tracks and waiting trains.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 22}
+{"photo_id": 1027, "caption": "Soft light tracing the quiet hopes behind her gaze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 33}
+{"photo_id": 1028, "caption": "Charred trees reach skyward beneath a heavy, muted dawn.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 1029, "caption": "Above the city's pulse, the park stretches like a green heart.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 25}
+{"photo_id": 1031, "caption": "Two towering walls of steel reaching toward the pale sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1032, "caption": "Where ancient earth fractures meet the endless desert.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 9}
+{"photo_id": 1033, "caption": "An empty escalator leads toward distant gates and open skies.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1035, "caption": "A lone figure embraces the thunder beneath rainbows.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 1036, "caption": "A lone tent stands resilient beneath towering snowy peaks.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 1037, "caption": "Sunrise spills light over the rugged cliffs and pines.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1038, "caption": "A lone red boat drifts beneath towering snowy peaks.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1039, "caption": "A waterfall spills into a lush valley wrapped in mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1041, "caption": "A restless wave curls beneath a heavy, brooding sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1042, "caption": "A lone figure watches stars swirl in the endless night.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1043, "caption": "Towering cliffs rise above a calm river framed by towering pines.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 14}
+{"photo_id": 1044, "caption": "A lone figure stands where the river meets the mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1045, "caption": "Jagged peaks emerge slowly from a thick, lingering mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1047, "caption": "Between weathered bricks, the city breathes in narrow spaces.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 1048, "caption": "Steel giants stretch skyward, framing a pale, endless sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 1049, "caption": "A lone figure stands beneath the towering island's shadow.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1051, "caption": "A weathered dock leads gently into the misty lake.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1052, "caption": "A jagged stone rises as the restless sea crashes below.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1053, "caption": "The restless sea weaving stories in frothy white patterns.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1054, "caption": "Windows scattered like memories on a weathered concrete canvas.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1055, "caption": "A distant village rests beneath heavy clouds by the shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1056, "caption": "The sky and earth dissolve into a seamless, endless calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1057, "caption": "Sunlight traces the rugged coastline where sea meets mountain.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1058, "caption": "A striped field divided by light and shadow's steady hand.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1059, "caption": "A jacket waits beside a paddle, stories hung on the wall.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 1061, "caption": "The restless sea meets a rugged, windswept shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1062, "caption": "A small face wrapped in soft fabric, lost in thought.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 1063, "caption": "A lone car emerges from the shadowed tunnel of trees.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1064, "caption": "Trees stand like shadows above a sea of swirling mist.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 23}
+{"photo_id": 1065, "caption": "A narrow path between aged walls leads to the sea.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 21}
+{"photo_id": 1066, "caption": "Soft eyes tracing the gentle presence just beyond reach.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 1067, "caption": "Sunlight spills over glass towers reaching toward the calm lake.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1068, "caption": "Two fragile leaves reach upward beside a jar of calm.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1069, "caption": "An orange jellyfish drifts like a flame through blue.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1071, "caption": "The classic Continental waits, timeless beneath city lights.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 10}
+{"photo_id": 1072, "caption": "An old truck wears time's patina in an open field.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 1073, "caption": "Pages worn by time, each one a doorway to another world.", "source": "teacher", "status": "ok", "problems": [], "attempts": 2, "tokens_in": 2450, "tokens_out": 24}
+{"photo_id": 1074, "caption": "The lioness holds the shadows deep within her gaze.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1075, "caption": "The tower stands tall, framed by shadowed giants at dusk.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 13}
+{"photo_id": 1076, "caption": "Steel veins climb skyward, framing the edge of light.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1077, "caption": "Two cyclists blur past, chasing shadows on the street.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1078, "caption": "Windows aglow with scattered traces of life in the night.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}
+{"photo_id": 1079, "caption": "A glowing circle spins fire and sparks into the night.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1081, "caption": "A sharp ascent of layered white planes against the sky.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1082, "caption": "A pair of worn hands coax melodies from old keys.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 11}
+{"photo_id": 1083, "caption": "Two figures float gently above the deep, still water.", "source": "teacher", "status": "ok", "problems": [], "attempts": 3, "tokens_in": 3675, "tokens_out": 35}
+{"photo_id": 1084, "caption": "A gathering of wrinkled forms resting along the shore.", "source": "teacher", "status": "ok", "problems": [], "attempts": 1, "tokens_in": 1225, "tokens_out": 12}

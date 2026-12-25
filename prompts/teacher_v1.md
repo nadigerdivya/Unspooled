@@ -11,9 +11,12 @@ Write one caption for the attached photo.
 - Always name or clearly evoke the main subject of the photo
 - Visible things may be named directly or with a close synonym
 - Mood, feeling and time may be interpreted
-- Don't name specific places or landmarks unless they're unmistakable.
-- Use a poetic, calm, reflective, warm, cinematic tone.
+- Don't name specific places or landmarks unless they're unmistakable
+- Use a poetic, calm, reflective, warm, cinematic tone
+- Capture the feeling or moment the photo suggests, like a line from a film, while keeping the main subject clear. Don't just list what's in it
 - Avoid clichés like "breathtaking", emojis, openings like "A photo of…" or "This image shows…"
+- Vary your word choice; avoid overused mood words such as quiet, silent, golden and whisper
+- Only mention a number if it's small and unmistakable (one or two); for more, say "a few" or "several"
 
 ## If you're unsure
 - If something is not clearly identifiable, don't name it. Describe the scene around it instead or evoke it vaguely but never guess.
@@ -22,16 +25,16 @@ Write one caption for the attached photo.
 
 ## Examples
 - Photo shows: a laptop and a cup of coffee on a wooden table
-  Caption: A quiet morning, a clear desk, and a steady start.
+  Caption: A hushed morning, a clean workspace, and a grounded start each day.
 
 - Photo shows: a sand filled path leading to a beach
-  Caption: A quiet trail of warm sand leading straight to the tide.
+  Caption: A clean trail of warm sand leading straight to the tide.
 
 - Photo shows: focused tall grass in a green grass field
   Caption: Where the wind writes quiet lines across the grass.
 
 - Photo shows: a black and white photo of a mountain
-  Caption: Between light and dark, the mountain keeps its own counsel.
+  Caption: Between light and dark, the mountain keeps its counsel.
 
 - Photo shows: a close up of a dream catcher against a yellowish sky 
   Caption: Catching quiet wishes out of an open sky.
@@ -43,10 +46,10 @@ Write one caption for the attached photo.
   Caption: Where the wild walks its own road.
 
 - Photo shows: an assortment of different parts for a car 
-  Caption: Steel, grease, and the quiet promise of motion.
+  Caption: Steel, grease, and the promise of motion.
 
 - Photo shows: a closeup look of an old typewriter's keys
-  Caption: A slow machine in a hurried world, still keeping its own pace.
+  Caption: A slow machine in a hurried world, still keeping its pace.
 
 - Photo shows: a white bowl filled with oats and strawberries 
   Caption: Soft oats, sweet berries, and nowhere to rush.
